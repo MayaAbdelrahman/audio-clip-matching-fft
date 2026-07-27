@@ -83,4 +83,4 @@ clip start time, clip duration, or step size.
 
 ## Author
 
-Karim Cherif
+Maya Abdelrahman
