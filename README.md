@@ -31,12 +31,22 @@ The small offset comes from the step size used in the sliding window search
 
 ## Visual Output
 
-The script generates:
-- Full signal waveform (time domain)
-- Extracted clip waveform (time domain)
-- Clip spectrum (frequency domain)
-- Similarity score vs. time, with actual vs. detected position marked
-- Side-by-side comparison of the original clip and detected segment
+The script generates the following plots:
+
+**Full signal (time domain)**
+![Full signal](01_full_signal.jpeg)
+
+**Extracted clip (time domain)**
+![Clip time domain](02_clip_time_domain.jpeg)
+
+**Clip spectrum (frequency domain)**
+![Clip frequency domain](03_clip_frequency_domain.jpeg)
+
+**Similarity score vs. time**, with actual vs. detected position marked
+![Similarity score](04_similarity_score.jpeg)
+
+**Original clip vs. detected segment**
+![Clip vs detected](05_clip_vs_detected.jpeg)
 
 ## How It Works
 
