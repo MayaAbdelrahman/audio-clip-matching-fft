@@ -4,6 +4,8 @@ A signal processing project that locates a short audio clip's position within
 a longer recording by comparing frequency-domain (FFT) representations across
 a sliding window, using cosine similarity as the matching metric.
 
+Built for our **Signals and Systems** course.
+
 ## Overview
 
 Given a full-length `.wav` recording and a short excerpt taken from somewhere
