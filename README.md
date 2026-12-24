@@ -34,19 +34,19 @@ The small offset comes from the step size used in the sliding window search
 The script generates the following plots:
 
 **Full signal (time domain)**
-![Full signal](01_full_signal.jpeg)
+![Full signal](images/01_full_signal.jpeg)
 
 **Extracted clip (time domain)**
-![Clip time domain](02_clip_time_domain.jpeg)
+![Clip time domain](images/02_clip_time_domain.jpeg)
 
 **Clip spectrum (frequency domain)**
-![Clip frequency domain](03_clip_frequency_domain.jpeg)
+![Clip frequency domain](images/03_clip_frequency_domain.jpeg)
 
 **Similarity score vs. time**, with actual vs. detected position marked
-![Similarity score](04_similarity_score.jpeg)
+![Similarity score](images/04_similarity_score.jpeg)
 
 **Original clip vs. detected segment**
-![Clip vs detected](05_clip_vs_detected.jpeg)
+![Clip vs detected](images/05_clip_vs_detected.jpeg)
 
 ## How It Works
 
@@ -74,8 +74,8 @@ pip install -r requirements.txt
 
 ## Usage
 
-Place your audio file (default expected name: `Audio.wav`) in the project
-directory, then run:
+Place any `.wav` recording in the project directory (default expected name:
+`Audio.wav`; audio files aren't included in the repository), then run:
 
 ```bash
 python signal_matcher.py
@@ -91,6 +91,16 @@ clip start time, clip duration, or step size.
 - Batch matching of multiple clips against one recording
 - Noise robustness testing (matching under added noise / different SNRs)
 
-## Author
+## Project Structure
 
-Maya Abdelrahman
+```
+signal_matcher.py   the full pipeline: loading, FFT, sliding-window search, plots
+requirements.txt    Python dependencies
+images/             the plots shown above
+```
+
+## Team
+
+- Maya Abdelrahman
+- Sarah Hany
+- Karim Sherif
